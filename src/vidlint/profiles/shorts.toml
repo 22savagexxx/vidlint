@@ -1,0 +1,22 @@
+name = "shorts"
+title = "YouTube Shorts"
+source = "https://support.google.com/youtube/answer/10059070"
+verified = "2026-12-11"
+notes = """\
+The cited page states the 3-minute limit and the 1080p maximum. It does not \
+spell out an aspect-ratio rule, so vertical-or-square is listed as a \
+recommendation. Encoding advice is from https://support.google.com/youtube/answer/1722171."""
+
+[require]
+duration = [0, 180]
+
+[recommend]
+max_short_side = 1080
+aspect = ["1:100", "1:1"]
+containers = ["mp4"]
+faststart = true
+video_codecs = ["h264"]
+progressive = true
+chroma = "4:2:0"
+audio_codecs = ["aac", "opus"]
+audio_sample_rate = 48000

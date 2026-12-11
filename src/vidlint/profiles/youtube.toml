@@ -1,0 +1,14 @@
+name = "youtube"
+title = "YouTube (recommended upload settings)"
+source = "https://support.google.com/youtube/answer/1722171"
+verified = "2026-12-11"
+notes = "YouTube accepts far more than this and re-encodes everything; these are its recommended settings, so every check is a warning."
+
+[recommend]
+containers = ["mp4"]
+faststart = true
+video_codecs = ["h264"]
+progressive = true
+chroma = "4:2:0"
+audio_codecs = ["aac", "opus"]
+audio_sample_rate = 48000

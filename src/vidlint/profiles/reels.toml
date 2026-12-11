@@ -1,0 +1,24 @@
+name = "reels"
+title = "Instagram Reels"
+source = "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#reels-specs"
+verified = "2026-12-11"
+notes = "Limits for Reels published through the Instagram Graph API. The in-app uploader is more forgiving."
+
+[require]
+containers = ["mp4", "mov"]
+faststart = true
+video_codecs = ["h264", "hevc"]
+progressive = true
+chroma = "4:2:0"
+fps = [23, 60]
+max_width = 1920
+aspect = ["1:100", "10:1"]
+max_video_bitrate_kbps = 25000
+audio_codecs = ["aac"]
+max_audio_sample_rate = 48000
+max_audio_channels = 2
+duration = [3, 900]
+max_size_mb = 300
+
+[recommend]
+aspect = ["9:16", "9:16"]

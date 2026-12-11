@@ -1,0 +1,14 @@
+name = "telegram-bot"
+title = "Telegram Bot API (sendVideo)"
+source = "https://core.telegram.org/bots/api#sendvideo"
+verified = "2026-12-11"
+notes = "The limit for files a bot uploads through the cloud Bot API. Non-MPEG4 files may arrive as a document instead of a playable video."
+
+[require]
+max_size_mb = 50
+
+[recommend]
+containers = ["mp4"]
+video_codecs = ["h264"]
+audio_codecs = ["aac"]
+faststart = true
